@@ -1,0 +1,40 @@
+{
+    "name": "oxlabs/oxpay-shopware6",
+    "description": "OxPay Crypto Payment Gateway for Shopware 6 (USDT, USDC, TON, SOL, BTC - Non-Custodial or Custodial)",
+    "type": "shopware-platform-plugin",
+    "version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://oxwallet.app/oxpay",
+    "authors": [
+        {
+            "name": "OxWallet / OxLabs",
+            "homepage": "https://oxwallet.app"
+        }
+    ],
+    "require": {
+        "php": "^8.1 || ^8.2 || ^8.3",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "shopware/core": "~6.5.0 || ~6.6.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "OxLabs\\OxPayPayment\\": "src/"
+        }
+    },
+    "extra": {
+        "shopware-plugin-class": "OxLabs\\OxPayPayment\\OxPayPayment",
+        "label": {
+            "en-GB": "OxPay Crypto Payment Gateway (OxWallet)"
+        },
+        "description": {
+            "en-GB": "Accept USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, Base, ERC-20), USDC, TON, SOL, and BTC with 0.5% flat fee and optional Non-Custodial settlement."
+        },
+        "manufacturerLink": {
+            "en-GB": "https://oxwallet.app/oxpay"
+        },
+        "supportLink": {
+            "en-GB": "https://github.com/Oxchanger/oxpay-shopware6"
+        }
+    }
+}

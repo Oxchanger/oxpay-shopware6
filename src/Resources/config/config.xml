@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/shopware/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+    <card>
+        <title>OxPay Crypto Payment Gateway Settings</title>
+
+        <input-field type="text">
+            <name>apiUrl</name>
+            <label>OxPay API Base URL</label>
+            <defaultValue>https://oxwallet.app</defaultValue>
+            <helpText>Default: https://oxwallet.app</helpText>
+        </input-field>
+
+        <input-field type="password">
+            <name>apiKey</name>
+            <label>OxPay API Key (X-OxPay-Key)</label>
+            <helpText>Paste your Live (oxp_live_...) or Sandbox (oxp_test_...) API key from https://oxwallet.app/#oxpay</helpText>
+        </input-field>
+
+        <input-field type="password">
+            <name>webhookSecret</name>
+            <label>Webhook Secret (HMAC-SHA256)</label>
+            <helpText>Configure your OxPay Webhook URL to https://yourstore.com/oxpay/webhook</helpText>
+        </input-field>
+
+        <input-field type="single-select">
+            <name>custodyMode</name>
+            <label>Custody Mode</label>
+            <defaultValue></defaultValue>
+            <options>
+                <option>
+                    <id></id>
+                    <name>Use Store Default</name>
+                </option>
+                <option>
+                    <id>non_custodial</id>
+                    <name>Non-Custodial (Direct to Merchant Wallet)</name>
+                </option>
+                <option>
+                    <id>custodial</id>
+                    <name>Custodial (OxPay Merchant Vault)</name>
+                </option>
+            </options>
+        </input-field>
+    </card>
+</config>
